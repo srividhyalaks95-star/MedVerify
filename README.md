@@ -4,6 +4,8 @@ MedVerify checks an LLM's answer to a biomedical question claim by claim against
 
 Track: *Inference and Grounding: Factuality and Verification* (individual project).
 
+**Video walkthrough:** [Watch on YouTube](https://youtu.be/erqQ0LTJCao?si=iyEdWNHg95g4tH8L)
+
 ![MedVerify pipeline](docs/pipeline.png)
 
 ## Systems compared
@@ -79,7 +81,6 @@ medverify_e2e/     pipeline (pipeline.py, pipeline_v2.py, prompts_v2.py), retrie
                    evaluation, Streamlit apps, offline tests
 results/e2e/       V1 results (v1/) and frozen V2 runs, summaries and grounding outputs (v2/)
 data/llm_cache/    cached LLM responses
-report/            paper (LaTeX) and video script
 docs/              figures used in this README
 ```
 
