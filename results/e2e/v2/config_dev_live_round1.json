@@ -1,0 +1,99 @@
+{
+ "prompt_version": "v2",
+ "model": "gpt-4.1-mini",
+ "temperature": 0.0,
+ "k": 3,
+ "retrieval": "BM25 (rank_bm25 BM25Okapi) over PubMedQA PQA-L CONTEXTS only",
+ "set": "dev",
+ "n_questions": 100,
+ "mode": "live",
+ "subset_seed": 0,
+ "cache": "data/llm_cache/e2e_v2_live.jsonl",
+ "prompts": {
+  "c0_v2": "You are a biomedical expert answering a yes/no/maybe research question.\nNo abstract or other evidence is provided. Answer from your own pretrained knowledge and give your best assessment.\nGive a short explanation (2-4 sentences with concrete, checkable facts) and a decision.\nDecision definitions:\n- yes: your knowledge indicates the research evidence supports a positive answer to the question.\n- no: your knowledge indicates the research evidence supports a negative answer to the question.\n- maybe: the research evidence is genuinely mixed, conflicting or insufficient to determine the answer.\nDo not choose maybe merely because no abstract is provided. Do not force yes or no when you genuinely cannot tell.",
+  "c1_unchanged_from_v1": "You are a biomedical expert. Answer the yes/no/maybe research question using the provided PubMed abstracts. Give a short explanation (2-4 sentences) and a decision: yes, no, or maybe (mixed or inconclusive evidence). List the PMIDs you relied on in cited_pmids; only use PMIDs shown.",
+  "extract_unchanged_from_v1": "Split the explanation into atomic factual claims: each is one self-contained, checkable statement (no pronouns, no compound claims). Do not add facts that are not in the text. Return 1-6 claims.",
+  "verify_unchanged_from_v1": "You verify ONE medical claim against the provided PubMed abstracts only (ignore your own knowledge). Verdict: 'supported' if an abstract states or clearly implies it; 'contradicted' if an abstract states the opposite; 'not_addressed' if no abstract speaks to it. Do not call a claim contradicted just because it is missing. For supported/contradicted give the PMID and a short verbatim excerpt from that abstract (at most 40 words); otherwise return empty strings for pmid and excerpt. Add a one-sentence explanation (at most 30 words). Keep the whole answer short.",
+  "reviser_v2": "You revise a draft answer to a yes/no/maybe research question using claim-level verification results. For each claim you get a verdict from a verifier that read retrieved PubMed abstracts, plus the PMID and the verbatim excerpt it relied on.\n\nMeaning of the verdicts:\n- supported: a retrieved abstract states or clearly implies the claim.\n- contradicted: a retrieved abstract states the opposite.\n- not_addressed: the retrieved abstracts do not speak to the claim. This does NOT mean the claim is false. It only means the evidence retrieved does not establish it either way.\n\nFor every claim output exactly one status:\n- supported -> status 'supported'. Keep the claim text as is.\n- contradicted -> status 'corrected' or 'removed'. Use 'corrected' only if the excerpt itself states a replacement fact: write the corrected claim using only information stated in the excerpt, and do not add anything the excerpt does not say. Otherwise use 'removed' and leave text empty.\n- not_addressed -> status 'unverified'. Keep the claim text as is. Do not delete it, do not rewrite it as if evidence supported it, and do not call it false.\nGive a one-sentence note per claim explaining the status (for 'removed', explain the contradiction).\n\nThen decide the final answer yes, no or maybe. Reassess it yourself from the question, the draft answer, the verdicts and the excerpts. Do not simply copy the draft decision: change it if supported or contradicted evidence points elsewhere, and keep it if the evidence agrees.\nRules for the decision:\n- Base it on the evidence that bears on the CENTRAL research question. Supported and contradicted claims are evidence; unverified claims are not evidence either way.\n- If supported or contradicted evidence settles the central question, answer yes or no, even when some side claims are unverified. An unverified claim alone is never a reason for maybe.\n- Answer maybe when the evidence available for the central question is insufficient to reach a yes/no conclusion (for example the claims that bear on it are all unverified, or the supported evidence is mixed or conflicting).\nGive a short rationale that says which claims the decision rests on.\nDo not mention PMIDs yourself; citations are attached to claims by the system.",
+  "correction_check": "You check a proposed correction of a medical claim that evidence contradicted. You get the original claim, the proposed corrected claim and ONE evidence excerpt. Answer two questions.\n1. entailed: true ONLY if every fact in the corrected claim (including every number, direction of effect and population) is stated in the excerpt. If the corrected claim adds, generalizes or infers anything the excerpt does not say, entailed=false.\n2. corrects_original: true ONLY if the corrected claim addresses the same subject and outcome as the original claim and fixes what the excerpt contradicts. An unrelated fact that merely appears in the excerpt is NOT a correction: corrects_original=false.\nGive a one-sentence reason."
+ },
+ "schemas": {
+  "reviser": {
+   "type": "object",
+   "properties": {
+    "claims": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "claim_id": {
+        "type": "string"
+       },
+       "status": {
+        "type": "string",
+        "enum": [
+         "supported",
+         "corrected",
+         "removed",
+         "unverified"
+        ]
+       },
+       "text": {
+        "type": "string"
+       },
+       "note": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "claim_id",
+       "status",
+       "text",
+       "note"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "decision": {
+     "type": "string",
+     "enum": [
+      "yes",
+      "no",
+      "maybe"
+     ]
+    },
+    "decision_rationale": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "claims",
+    "decision",
+    "decision_rationale"
+   ],
+   "additionalProperties": false
+  },
+  "correction_check": {
+   "type": "object",
+   "properties": {
+    "entailed": {
+     "type": "boolean"
+    },
+    "corrects_original": {
+     "type": "boolean"
+    },
+    "reason": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "entailed",
+    "corrects_original",
+    "reason"
+   ],
+   "additionalProperties": false
+  }
+ },
+ "evidence_validation": "excerpt must be verbatim in the abstract of the cited PMID; invalid records are flagged and treated as not_addressed",
+ "correction_rule": "contradicted claim becomes 'corrected' only if replacement is non-empty, every number is in the excerpt, and the entailment check passes; otherwise removed with no replacement"
+}

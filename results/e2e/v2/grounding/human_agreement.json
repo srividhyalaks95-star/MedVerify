@@ -1,0 +1,65 @@
+{
+ "n_annotated": 60,
+ "n_in_sample": 60,
+ "agreement": 0.75,
+ "cohen_kappa": 0.6153846153846154,
+ "per_class_judge_vs_human": {
+  "supported": {
+   "precision": 0.7333333333333333,
+   "recall": 0.9166666666666666,
+   "f1": 0.8148148148148148,
+   "human_support": 24
+  },
+  "contradicted": {
+   "precision": 0.8,
+   "recall": 0.7058823529411765,
+   "f1": 0.75,
+   "human_support": 17
+  },
+  "not_addressed": {
+   "precision": 0.7333333333333333,
+   "recall": 0.5789473684210527,
+   "f1": 0.6470588235294118,
+   "human_support": 19
+  }
+ },
+ "confusion_rows_human_cols_judge": {
+  "labels": [
+   "supported",
+   "contradicted",
+   "not_addressed"
+  ],
+  "matrix": [
+   [
+    22,
+    2,
+    0
+   ],
+   [
+    1,
+    12,
+    4
+   ],
+   [
+    7,
+    1,
+    11
+   ]
+  ]
+ },
+ "validates": "gold-evidence judge only (annotator saw the gold abstract)",
+ "per_condition_agreement": {
+  "C0": {
+   "n": 40,
+   "agreement": 0.65
+  },
+  "C1": {
+   "n": 20,
+   "agreement": 0.95
+  },
+  "C2": {
+   "n": 35,
+   "agreement": 0.6285714285714286
+  }
+ }
+}

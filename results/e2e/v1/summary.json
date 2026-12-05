@@ -1,0 +1,87 @@
+{
+ "run": "run_live_n200_k3.jsonl",
+ "n": 200,
+ "metrics": {
+  "C0": {
+   "accuracy": 0.375,
+   "macro_f1": 0.3019380630423168
+  },
+  "C1": {
+   "accuracy": 0.745,
+   "macro_f1": 0.6322946217494091
+  },
+  "C2": {
+   "accuracy": 0.435,
+   "macro_f1": 0.4008946383653644
+  }
+ },
+ "c0_to_c2": {
+  "wrong_to_right": 22,
+  "right_to_wrong": 10,
+  "wrong_to_wrong": 12,
+  "unchanged": 156
+ },
+ "c0_to_c1": {
+  "wrong_to_right": 80,
+  "right_to_wrong": 6,
+  "wrong_to_wrong": 14,
+  "unchanged": 100
+ },
+ "c2_vs_c0": {
+  "diff": 0.0988133399779492,
+  "ci": [
+   0.039839814947230046,
+   0.15847462700540982
+  ]
+ },
+ "c1_vs_c0": {
+  "diff": 0.33030229645874637,
+  "ci": [
+   0.24972833278748435,
+   0.41239603591991764
+  ]
+ },
+ "c2_vs_c1": {
+  "diff": -0.23148895648079718,
+  "ci": [
+   -0.3147378737775497,
+   -0.15415729906926728
+  ]
+ },
+ "overhead": [
+  {
+   "condition": "C0",
+   "llm_calls": 1.0,
+   "input_tokens": 124.67,
+   "output_tokens": 93.605,
+   "cost_usd": 0.00019963599999999997,
+   "latency_s": 0.0
+  },
+  {
+   "condition": "C1",
+   "llm_calls": 1.0,
+   "input_tokens": 1086.275,
+   "output_tokens": 120.3,
+   "cost_usd": 0.00062699,
+   "latency_s": 0.6231
+  },
+  {
+   "condition": "C2",
+   "llm_calls": 8.935,
+   "input_tokens": 7682.42,
+   "output_tokens": 813.505,
+   "cost_usd": 0.004374576,
+   "latency_s": 11.918955
+  }
+ ],
+ "gold_distribution": {
+  "yes": 108,
+  "no": 73,
+  "maybe": 19
+ },
+ "bucket_counts": {
+  "Retrieval misses": 182,
+  "Misleading evidence": 68,
+  "Over-correction": 10
+ }
+}

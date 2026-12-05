@@ -1,0 +1,458 @@
+{
+ "grounding": {
+  "gold": {
+   "C0": {
+    "n_claims": 592,
+    "judge_failed": 0,
+    "counts": {
+     "supported": 334,
+     "contradicted": 26,
+     "not_addressed": 232
+    },
+    "shares": {
+     "supported": 0.5641891891891891,
+     "contradicted": 0.04391891891891892,
+     "not_addressed": 0.3918918918918919
+    },
+    "share_ci95": {
+     "supported": [
+      0.509916522900551,
+      0.6182633526383525
+     ],
+     "contradicted": [
+      0.025209026563645594,
+      0.0643060015884526
+     ],
+     "not_addressed": [
+      0.34002162766293265,
+      0.4444444444444444
+     ]
+    },
+    "answers_with_any_contradicted": 19,
+    "answers_with_any_claims": 100
+   },
+   "C1": {
+    "n_claims": 547,
+    "judge_failed": 0,
+    "counts": {
+     "supported": 439,
+     "contradicted": 56,
+     "not_addressed": 52
+    },
+    "shares": {
+     "supported": 0.8025594149908593,
+     "contradicted": 0.10237659963436929,
+     "not_addressed": 0.09506398537477148
+    },
+    "share_ci95": {
+     "supported": [
+      0.767398150629858,
+      0.8351459339774557
+     ],
+     "contradicted": [
+      0.08362247924080664,
+      0.12226742886935794
+     ],
+     "not_addressed": [
+      0.06295715457154571,
+      0.12956204379562045
+     ]
+    },
+    "answers_with_any_contradicted": 53,
+    "answers_with_any_claims": 100
+   },
+   "C2": {
+    "n_claims": 590,
+    "judge_failed": 0,
+    "counts": {
+     "supported": 351,
+     "contradicted": 10,
+     "not_addressed": 229
+    },
+    "shares": {
+     "supported": 0.5949152542372881,
+     "contradicted": 0.01694915254237288,
+     "not_addressed": 0.38813559322033897
+    },
+    "share_ci95": {
+     "supported": [
+      0.5422297297297297,
+      0.6462585034013606
+     ],
+     "contradicted": [
+      0.0067226890756302525,
+      0.02916202915066292
+     ],
+     "not_addressed": [
+      0.336703929245855,
+      0.44122779060860023
+     ]
+    },
+    "answers_with_any_contradicted": 8,
+    "answers_with_any_claims": 100
+   },
+   "paired_share_differences": {
+    "C2-C0:supported": {
+     "diff": 0.03072606504809894,
+     "ci95": [
+      0.01469029643423056,
+      0.04804218543850875
+     ]
+    },
+    "C2-C0:contradicted": {
+     "diff": -0.02696976637654604,
+     "ci95": [
+      -0.04150720981284478,
+      -0.01338333352696458
+     ]
+    },
+    "C2-C0:not_addressed": {
+     "diff": -0.0037562986715529156,
+     "ci95": [
+      -0.010274782068705893,
+      0.0014827965483056977
+     ]
+    },
+    "C2-C1:supported": {
+     "diff": -0.20764416075357117,
+     "ci95": [
+      -0.25961852989484174,
+      -0.15779895110218
+     ]
+    },
+    "C2-C1:contradicted": {
+     "diff": -0.08542744709199641,
+     "ci95": [
+      -0.10804525492891077,
+      -0.06242215830738015
+     ]
+    },
+    "C2-C1:not_addressed": {
+     "diff": 0.2930716078455675,
+     "ci95": [
+      0.24039373179592485,
+      0.3477827744285073
+     ]
+    }
+   }
+  },
+  "retrieved": {
+   "C0": {
+    "n_claims": 592,
+    "judge_failed": 0,
+    "counts": {
+     "supported": 375,
+     "contradicted": 20,
+     "not_addressed": 197
+    },
+    "shares": {
+     "supported": 0.6334459459459459,
+     "contradicted": 0.033783783783783786,
+     "not_addressed": 0.3327702702702703
+    },
+    "share_ci95": {
+     "supported": [
+      0.5824802428429372,
+      0.688777420285918
+     ],
+     "contradicted": [
+      0.017181393786139944,
+      0.05245346869712352
+     ],
+     "not_addressed": [
+      0.28087317414275353,
+      0.38540507523858375
+     ]
+    },
+    "answers_with_any_contradicted": 15,
+    "answers_with_any_claims": 100
+   },
+   "C1": {
+    "n_claims": 547,
+    "judge_failed": 0,
+    "counts": {
+     "supported": 479,
+     "contradicted": 24,
+     "not_addressed": 44
+    },
+    "shares": {
+     "supported": 0.8756855575868373,
+     "contradicted": 0.043875685557586835,
+     "not_addressed": 0.08043875685557587
+    },
+    "share_ci95": {
+     "supported": [
+      0.8469940493553468,
+      0.903778115339516
+     ],
+     "contradicted": [
+      0.029302689997388352,
+      0.060152090993908114
+     ],
+     "not_addressed": [
+      0.05414191995652343,
+      0.10929035195957458
+     ]
+    },
+    "answers_with_any_contradicted": 24,
+    "answers_with_any_claims": 100
+   },
+   "C2": {
+    "n_claims": 590,
+    "judge_failed": 0,
+    "counts": {
+     "supported": 392,
+     "contradicted": 7,
+     "not_addressed": 191
+    },
+    "shares": {
+     "supported": 0.6644067796610169,
+     "contradicted": 0.011864406779661017,
+     "not_addressed": 0.32372881355932204
+    },
+    "share_ci95": {
+     "supported": [
+      0.6147229021792218,
+      0.7150456040669856
+     ],
+     "contradicted": [
+      0.003327648824495166,
+      0.023728813559322035
+     ],
+     "not_addressed": [
+      0.2735039149888143,
+      0.3745764129017629
+     ]
+    },
+    "answers_with_any_contradicted": 5,
+    "answers_with_any_claims": 100
+   },
+   "paired_share_differences": {
+    "C2-C0:supported": {
+     "diff": 0.030960833715070968,
+     "ci95": [
+      0.015003178291656986,
+      0.048260542474352366
+     ]
+    },
+    "C2-C0:contradicted": {
+     "diff": -0.02191937700412277,
+     "ci95": [
+      -0.03527853347704637,
+      -0.00998044863997226
+     ]
+    },
+    "C2-C0:not_addressed": {
+     "diff": -0.009041456710948248,
+     "ci95": [
+      -0.017154134794507628,
+      -0.0018463019710191297
+     ]
+    },
+    "C2-C1:supported": {
+     "diff": -0.2112787779258204,
+     "ci95": [
+      -0.26179603607193,
+      -0.16401840618331529
+     ]
+    },
+    "C2-C1:contradicted": {
+     "diff": -0.03201127877792582,
+     "ci95": [
+      -0.051298979995834555,
+      -0.014133625544862053
+     ]
+    },
+    "C2-C1:not_addressed": {
+     "diff": 0.24329005670374615,
+     "ci95": [
+      0.1963880987412221,
+      0.29183814760348203
+     ]
+    }
+   }
+  }
+ },
+ "c2_runtime_status_vs_judge_final_claims": {
+  "gold": {
+   "supported": {
+    "not_addressed": 66,
+    "supported": 274,
+    "contradicted": 6
+   },
+   "unverified": {
+    "not_addressed": 163,
+    "supported": 60,
+    "contradicted": 4
+   },
+   "corrected": {
+    "supported": 17
+   }
+  },
+  "retrieved": {
+   "supported": {
+    "not_addressed": 48,
+    "supported": 295,
+    "contradicted": 3
+   },
+   "unverified": {
+    "not_addressed": 143,
+    "supported": 80,
+    "contradicted": 4
+   },
+   "corrected": {
+    "supported": 17
+   }
+  }
+ },
+ "c2_original_claims_by_runtime_status_vs_judge": {
+  "gold": {
+   "supported": {
+    "not_addressed": 66,
+    "supported": 274,
+    "contradicted": 6
+   },
+   "unverified": {
+    "not_addressed": 163,
+    "supported": 60,
+    "contradicted": 4
+   },
+   "corrected": {
+    "contradicted": 14,
+    "not_addressed": 3
+   },
+   "removed": {
+    "contradicted": 2
+   }
+  },
+  "retrieved": {
+   "supported": {
+    "not_addressed": 48,
+    "supported": 295,
+    "contradicted": 3
+   },
+   "unverified": {
+    "not_addressed": 143,
+    "supported": 80,
+    "contradicted": 4
+   },
+   "corrected": {
+    "contradicted": 11,
+    "not_addressed": 6
+   },
+   "removed": {
+    "contradicted": 2
+   }
+  }
+ },
+ "version": "grounding_v1",
+ "run_file": "/Users/srividhya/Documents/Coding/NLP_Assn/Final_Project/results/e2e/v2/run_heldout_live_k3.jsonl",
+ "mode": "live",
+ "n_questions": 100,
+ "evaluator_model": "gpt-4.1-mini",
+ "temperature": 0.0,
+ "evidence_sources": {
+  "gold": "question's own PubMedQA abstract (CONTEXTS text)",
+  "retrieved": "top-3 BM25 abstracts, question as query"
+ },
+ "gold_abstract_in_top3": {
+  "count": 98,
+  "of": 100
+ },
+ "judge_failures": 0,
+ "judge_flags": {
+  "evidence_pmid_not_in_evidence": 3
+ },
+ "c1_extraction_failures": [],
+ "claim_records": {
+  "C0": {
+   "total": 592,
+   "in_final_answer": 592
+  },
+  "C1": {
+   "total": 547,
+   "in_final_answer": 547
+  },
+  "C2": {
+   "total": 592,
+   "in_final_answer": 590
+  }
+ },
+ "usage": {
+  "calls_total": 2412,
+  "calls_real": 2412,
+  "calls_cached": 0,
+  "in_tokens": 2197625,
+  "out_tokens": 113570,
+  "latency_s": 3429.77,
+  "cost_usd": 1.060762,
+  "mode": "live",
+  "model": "gpt-4.1-mini",
+  "price_per_1M_in_out": [
+   0.4,
+   1.6
+  ]
+ },
+ "usage_by_stage": {
+  "c1_extract": {
+   "calls": 100,
+   "cached": 0,
+   "in_tok": 18478,
+   "out_tok": 12527,
+   "cost_usd": 0.027434
+  },
+  "ground_gold": {
+   "calls": 1156,
+   "cached": 0,
+   "in_tok": 718627,
+   "out_tok": 49402,
+   "cost_usd": 0.366494
+  },
+  "ground_retrieved": {
+   "calls": 1156,
+   "cached": 0,
+   "in_tok": 1460520,
+   "out_tok": 51641,
+   "cost_usd": 0.666834
+  }
+ },
+ "annotation_sample": {
+  "n_unique": 60,
+  "target": 60,
+  "seed": 0,
+  "per_condition_label_counts": {
+   "C0": {
+    "contradicted": 10,
+    "supported": 20,
+    "not_addressed": 10
+   },
+   "C1": {
+    "supported": 10,
+    "contradicted": 5,
+    "not_addressed": 5
+   },
+   "C2": {
+    "supported": 20,
+    "contradicted": 5,
+    "not_addressed": 10
+   }
+  },
+  "available_unique_by_condition_label": {
+   "C0": {
+    "supported": 334,
+    "contradicted": 26,
+    "not_addressed": 232
+   },
+   "C1": {
+    "supported": 439,
+    "contradicted": 56,
+    "not_addressed": 52
+   },
+   "C2": {
+    "supported": 351,
+    "contradicted": 10,
+    "not_addressed": 229
+   }
+  }
+ }
+}

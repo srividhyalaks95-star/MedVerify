@@ -1,0 +1,18 @@
+wrote /Users/srividhya/Documents/Coding/NLP_Assn/Final_Project/results/e2e/v2/run_heldout_live_k3.jsonl (100 questions, 592 claims)
+verifier failures: 1; invalid evidence records: 11; enforcement overrides: 5
+{
+ "calls_total": 1010,
+ "calls_real": 1010,
+ "calls_cached": 0,
+ "in_tokens": 1035518,
+ "out_tokens": 120262,
+ "latency_s": 2375.52,
+ "cost_usd": 0.606626,
+ "mode": "live",
+ "model": "gpt-4.1-mini",
+ "price_per_1M_in_out": [
+  0.4,
+  1.6
+ ]
+}
+exit=0

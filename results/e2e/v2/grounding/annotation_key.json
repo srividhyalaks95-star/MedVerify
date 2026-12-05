@@ -1,0 +1,697 @@
+[
+ {
+  "item_id": "H01",
+  "claim_key": "19198736|418be8d1a6",
+  "question_id": "19198736",
+  "claim": "Some studies suggest that SGA infants may have an increased risk of ROP due to impaired vascular development.",
+  "conditions": [
+   "C0"
+  ],
+  "judge_gold_label": "contradicted",
+  "judge_retrieved_label": "contradicted"
+ },
+ {
+  "item_id": "H02",
+  "claim_key": "22513023|6929c55b54",
+  "question_id": "22513023",
+  "claim": "Indigenous Australians have higher rates of chronic diseases compared to non-Indigenous Australians.",
+  "conditions": [
+   "C0",
+   "C2"
+  ],
+  "judge_gold_label": "supported",
+  "judge_retrieved_label": "supported"
+ },
+ {
+  "item_id": "H03",
+  "claim_key": "9199905|e40025abc7",
+  "question_id": "9199905",
+  "claim": "Vertical lines in esophageal mucosa (VLEM) have high specificity and moderate sensitivity for esophagitis in children.",
+  "conditions": [
+   "C1"
+  ],
+  "judge_gold_label": "supported",
+  "judge_retrieved_label": "supported"
+ },
+ {
+  "item_id": "H04",
+  "claim_key": "22680064|cabe48dea5",
+  "question_id": "22680064",
+  "claim": "Fetal position tends to stabilize late in pregnancy.",
+  "conditions": [
+   "C0",
+   "C2"
+  ],
+  "judge_gold_label": "supported",
+  "judge_retrieved_label": "supported"
+ },
+ {
+  "item_id": "H05",
+  "claim_key": "12142826|82acb4f480",
+  "question_id": "12142826",
+  "claim": "Pertrochanteric fractures are commonly treated with either intramedullary nails or extramedullary devices like sliding hip screws.",
+  "conditions": [
+   "C0",
+   "C2"
+  ],
+  "judge_gold_label": "supported",
+  "judge_retrieved_label": "supported"
+ },
+ {
+  "item_id": "H06",
+  "claim_key": "18948835|b5507ab02c",
+  "question_id": "18948835",
+  "claim": "Somatostatin mediates the insulinostatic effects of neuromedin U (NmU) in the rat pancreas.",
+  "conditions": [
+   "C1"
+  ],
+  "judge_gold_label": "supported",
+  "judge_retrieved_label": "supported"
+ },
+ {
+  "item_id": "H07",
+  "claim_key": "22955530|c9e226ef6c",
+  "question_id": "22955530",
+  "claim": "Some Type II fractures can be managed successfully without surgery.",
+  "conditions": [
+   "C0",
+   "C2"
+  ],
+  "judge_gold_label": "supported",
+  "judge_retrieved_label": "supported"
+ },
+ {
+  "item_id": "H08",
+  "claim_key": "17691856|03950c0713",
+  "question_id": "17691856",
+  "claim": "Midwives working in rural locations often have fewer opportunities for continuing education.",
+  "conditions": [
+   "C0",
+   "C2"
+  ],
+  "judge_gold_label": "contradicted",
+  "judge_retrieved_label": "supported"
+ },
+ {
+  "item_id": "H09",
+  "claim_key": "24669960|ee129bde78",
+  "question_id": "24669960",
+  "claim": "Some studies suggest that women may experience greater benefit from rt-PA compared to men.",
+  "conditions": [
+   "C0"
+  ],
+  "judge_gold_label": "contradicted",
+  "judge_retrieved_label": "contradicted"
+ },
+ {
+  "item_id": "H10",
+  "claim_key": "27216167|53d26e6b5f",
+  "question_id": "27216167",
+  "claim": "The study with PMID 27216167 addresses the association between education level and contact with specialist care among women reporting gynecological cancer alarm symptoms.",
+  "conditions": [
+   "C1"
+  ],
+  "judge_gold_label": "supported",
+  "judge_retrieved_label": "supported"
+ },
+ {
+  "item_id": "H11",
+  "claim_key": "15800018|d4eec629d0",
+  "question_id": "15800018",
+  "claim": "Other abstracts do not provide direct evidence related to CABG mortality and impaired fasting glucose.",
+  "conditions": [
+   "C1"
+  ],
+  "judge_gold_label": "contradicted",
+  "judge_retrieved_label": "supported"
+ },
+ {
+  "item_id": "H12",
+  "claim_key": "24995509|984c302fee",
+  "question_id": "24995509",
+  "claim": "Other abstracts do not address HIF1A polymorphisms or their relation to AMD.",
+  "conditions": [
+   "C1"
+  ],
+  "judge_gold_label": "contradicted",
+  "judge_retrieved_label": "supported"
+ },
+ {
+  "item_id": "H13",
+  "claim_key": "21402341|0fc4b3c229",
+  "question_id": "21402341",
+  "claim": "Significant carotid stenosis is more prevalent in high-risk groups defined by peripheral vascular disease, carotid bruit, diabetes, age over 70, or history of cerebrovascular disease.",
+  "conditions": [
+   "C1"
+  ],
+  "judge_gold_label": "supported",
+  "judge_retrieved_label": "supported"
+ },
+ {
+  "item_id": "H14",
+  "claim_key": "14631523|9f4fca431d",
+  "question_id": "14631523",
+  "claim": "Sub-classification provides useful prognostic information.",
+  "conditions": [
+   "C0",
+   "C2"
+  ],
+  "judge_gold_label": "contradicted",
+  "judge_retrieved_label": "contradicted"
+ },
+ {
+  "item_id": "H15",
+  "claim_key": "26237424|ccdfb6b673",
+  "question_id": "26237424",
+  "claim": "In elderly patients undergoing aortic valve replacement, severe PPM is associated with worse survival rates.",
+  "conditions": [
+   "C0",
+   "C2"
+  ],
+  "judge_gold_label": "contradicted",
+  "judge_retrieved_label": "contradicted"
+ },
+ {
+  "item_id": "H16",
+  "claim_key": "9199905|804f6c02aa",
+  "question_id": "9199905",
+  "claim": "Other abstracts do not pertain to esophageal mucosa or esophagitis.",
+  "conditions": [
+   "C1"
+  ],
+  "judge_gold_label": "contradicted",
+  "judge_retrieved_label": "contradicted"
+ },
+ {
+  "item_id": "H17",
+  "claim_key": "22251324|77a7d5b664",
+  "question_id": "22251324",
+  "claim": "Other studies in medical and general practice training with PMIDs 22449464 and 25940336 show some predictive validity of selection scores for later performance.",
+  "conditions": [
+   "C1"
+  ],
+  "judge_gold_label": "not_addressed",
+  "judge_retrieved_label": "supported"
+ },
+ {
+  "item_id": "H18",
+  "claim_key": "24340838|14499b205e",
+  "question_id": "24340838",
+  "claim": "The study in PMID 24340838 specifically investigated athletes with ventricular arrhythmias during exercise tests.",
+  "conditions": [
+   "C1"
+  ],
+  "judge_gold_label": "supported",
+  "judge_retrieved_label": "supported"
+ },
+ {
+  "item_id": "H19",
+  "claim_key": "22521460|6b29536875",
+  "question_id": "22521460",
+  "claim": "The route of delivery in women with eclampsia can significantly impact perinatal outcomes.",
+  "conditions": [
+   "C0",
+   "C2"
+  ],
+  "judge_gold_label": "not_addressed",
+  "judge_retrieved_label": "not_addressed"
+ },
+ {
+  "item_id": "H20",
+  "claim_key": "20197761|5906dcb3ad",
+  "question_id": "20197761",
+  "claim": "Irritable bowel syndrome (IBS) is commonly considered a diagnosis of exclusion.",
+  "conditions": [
+   "C0",
+   "C2"
+  ],
+  "judge_gold_label": "contradicted",
+  "judge_retrieved_label": "contradicted"
+ },
+ {
+  "item_id": "H21",
+  "claim_key": "24073931|b95be46f6d",
+  "question_id": "24073931",
+  "claim": "The study found no statistically significant difference in postoperative complications between the two groups.",
+  "conditions": [
+   "C1"
+  ],
+  "judge_gold_label": "supported",
+  "judge_retrieved_label": "supported"
+ },
+ {
+  "item_id": "H22",
+  "claim_key": "17578985|0fcc019bb9",
+  "question_id": "17578985",
+  "claim": "The presence of an elicited motor response indicates proximity to the nerve.",
+  "conditions": [
+   "C0",
+   "C2"
+  ],
+  "judge_gold_label": "supported",
+  "judge_retrieved_label": "supported"
+ },
+ {
+  "item_id": "H23",
+  "claim_key": "24995509|8c4e3e895f",
+  "question_id": "24995509",
+  "claim": "VEGF is a major factor in the abnormal blood vessel growth seen in neovascular AMD.",
+  "conditions": [
+   "C0",
+   "C2"
+  ],
+  "judge_gold_label": "not_addressed",
+  "judge_retrieved_label": "not_addressed"
+ },
+ {
+  "item_id": "H24",
+  "claim_key": "25150098|b4f8277a72",
+  "question_id": "25150098",
+  "claim": "The other abstracts (PMIDs 16319544 and 15939071) do not focus on black Africans and provide less directly relevant evidence.",
+  "conditions": [
+   "C1"
+  ],
+  "judge_gold_label": "not_addressed",
+  "judge_retrieved_label": "supported"
+ },
+ {
+  "item_id": "H25",
+  "claim_key": "23992109|fa3bdb6d16",
+  "question_id": "23992109",
+  "claim": "The approach of assessing urinary biomarkers is applicable to solitary kidneys.",
+  "conditions": [
+   "C0",
+   "C2"
+  ],
+  "judge_gold_label": "supported",
+  "judge_retrieved_label": "supported"
+ },
+ {
+  "item_id": "H26",
+  "claim_key": "26237424|550506205a",
+  "question_id": "26237424",
+  "claim": "Other abstracts do not address patient-prosthesis mismatch (PPM) or its impact on survival or quality of life in elderly patients after aortic valve replacement (AVR).",
+  "conditions": [
+   "C1"
+  ],
+  "judge_gold_label": "contradicted",
+  "judge_retrieved_label": "contradicted"
+ },
+ {
+  "item_id": "H27",
+  "claim_key": "9363529|f64a1ebc07",
+  "question_id": "9363529",
+  "claim": "One other abstract focuses on postoperative pain prediction.",
+  "conditions": [
+   "C1"
+  ],
+  "judge_gold_label": "not_addressed",
+  "judge_retrieved_label": "not_addressed"
+ },
+ {
+  "item_id": "H28",
+  "claim_key": "9363529|ed4eaf6fa4",
+  "question_id": "9363529",
+  "claim": "The overall relative risk of disability associated with higher psychological distress scores in the study with PMID 9363529 is 1.76.",
+  "conditions": [
+   "C1"
+  ],
+  "judge_gold_label": "supported",
+  "judge_retrieved_label": "supported"
+ },
+ {
+  "item_id": "H29",
+  "claim_key": "21712147|12b2112a95",
+  "question_id": "21712147",
+  "claim": "Combining antiretroviral agents into a single dosage form is often called fixed-dose combinations (FDCs).",
+  "conditions": [
+   "C0",
+   "C2"
+  ],
+  "judge_gold_label": "supported",
+  "judge_retrieved_label": "not_addressed"
+ },
+ {
+  "item_id": "H30",
+  "claim_key": "17259061|f1b2b347c0",
+  "question_id": "17259061",
+  "claim": "Reducing exposure to smoking portrayals lowers adolescents' susceptibility to smoking.",
+  "conditions": [
+   "C0",
+   "C2"
+  ],
+  "judge_gold_label": "supported",
+  "judge_retrieved_label": "supported"
+ },
+ {
+  "item_id": "H31",
+  "claim_key": "22302761|020dc618a1",
+  "question_id": "22302761",
+  "claim": "Serum levels of lidocaine and its metabolite became detectable and significantly higher after laser treatment.",
+  "conditions": [
+   "C1"
+  ],
+  "judge_gold_label": "supported",
+  "judge_retrieved_label": "supported"
+ },
+ {
+  "item_id": "H32",
+  "claim_key": "16361634|487b98b774",
+  "question_id": "16361634",
+  "claim": "Women with synchronous primary cancers of the endometrium and ovary may have Lynch syndrome.",
+  "conditions": [
+   "C0",
+   "C2"
+  ],
+  "judge_gold_label": "supported",
+  "judge_retrieved_label": "supported"
+ },
+ {
+  "item_id": "H33",
+  "claim_key": "24827404|37e991d656",
+  "question_id": "24827404",
+  "claim": "The volume of the resected stomach correlates with postoperative weight loss.",
+  "conditions": [
+   "C0"
+  ],
+  "judge_gold_label": "contradicted",
+  "judge_retrieved_label": "contradicted"
+ },
+ {
+  "item_id": "H34",
+  "claim_key": "24964725|0bf5f3f95c",
+  "question_id": "24964725",
+  "claim": "Incorporating culture, attitudes, and faith into outcome measures can provide a more comprehensive understanding of recovery.",
+  "conditions": [
+   "C0",
+   "C2"
+  ],
+  "judge_gold_label": "not_addressed",
+  "judge_retrieved_label": "supported"
+ },
+ {
+  "item_id": "H35",
+  "claim_key": "16510651|f292293e32",
+  "question_id": "16510651",
+  "claim": "It is challenging to isolate the direct impact of birth characteristics alone on intellectual outcomes due to familial effects and socioeconomic factors.",
+  "conditions": [
+   "C0",
+   "C2"
+  ],
+  "judge_gold_label": "supported",
+  "judge_retrieved_label": "supported"
+ },
+ {
+  "item_id": "H36",
+  "claim_key": "12142826|6dd38b3229",
+  "question_id": "12142826",
+  "claim": "Intramedullary nails offer biomechanical advantages due to their load-sharing properties and closer alignment with the mechanical axis of the femur.",
+  "conditions": [
+   "C0",
+   "C2"
+  ],
+  "judge_gold_label": "not_addressed",
+  "judge_retrieved_label": "not_addressed"
+ },
+ {
+  "item_id": "H37",
+  "claim_key": "26820719|2285b198da",
+  "question_id": "26820719",
+  "claim": "The differences in clinical and pathological features suggest that colorectal cancer in young patients can be considered a distinct clinical entity.",
+  "conditions": [
+   "C0",
+   "C2"
+  ],
+  "judge_gold_label": "supported",
+  "judge_retrieved_label": "supported"
+ },
+ {
+  "item_id": "H38",
+  "claim_key": "25675614|655a9f0515",
+  "question_id": "25675614",
+  "claim": "Several studies have shown that glucose levels in gingival crevicular blood correlate well with capillary blood glucose levels.",
+  "conditions": [
+   "C0",
+   "C2"
+  ],
+  "judge_gold_label": "supported",
+  "judge_retrieved_label": "supported"
+ },
+ {
+  "item_id": "H39",
+  "claim_key": "26471488|4e4d7613d7",
+  "question_id": "26471488",
+  "claim": "High mammographic density makes it more challenging to achieve clear surgical margins during breast-conserving surgery.",
+  "conditions": [
+   "C0",
+   "C2"
+  ],
+  "judge_gold_label": "not_addressed",
+  "judge_retrieved_label": "not_addressed"
+ },
+ {
+  "item_id": "H40",
+  "claim_key": "19142546|f822de4716",
+  "question_id": "19142546",
+  "claim": "Quantitative measures of left ventricular regional wall motion often improve after fibrous tissue resection in EMF patients, reflecting better myocardial mechanics and function.",
+  "conditions": [
+   "C0"
+  ],
+  "judge_gold_label": "contradicted",
+  "judge_retrieved_label": "contradicted"
+ },
+ {
+  "item_id": "H41",
+  "claim_key": "24827404|e8f397ef5d",
+  "question_id": "24827404",
+  "claim": "The study found no significant differences in percentage excess body weight loss among groups with different resected stomach volumes.",
+  "conditions": [
+   "C1"
+  ],
+  "judge_gold_label": "supported",
+  "judge_retrieved_label": "supported"
+ },
+ {
+  "item_id": "H42",
+  "claim_key": "22251324|fd1efd8092",
+  "question_id": "22251324",
+  "claim": "Non-cognitive assessments may predict clinical and interpersonal skills.",
+  "conditions": [
+   "C0",
+   "C2"
+  ],
+  "judge_gold_label": "contradicted",
+  "judge_retrieved_label": "not_addressed"
+ },
+ {
+  "item_id": "H43",
+  "claim_key": "10411439|1cce89bef0",
+  "question_id": "10411439",
+  "claim": "With proper precautions and patient selection, the risks associated with the Lloyd-Davies position are manageable.",
+  "conditions": [
+   "C0",
+   "C2"
+  ],
+  "judge_gold_label": "not_addressed",
+  "judge_retrieved_label": "not_addressed"
+ },
+ {
+  "item_id": "H44",
+  "claim_key": "15703931|c9cd1b430a",
+  "question_id": "15703931",
+  "claim": "Other abstracts do not provide relevant information regarding diabetes mellitus and FDG-PET efficacy in cervical cancer diagnosis.",
+  "conditions": [
+   "C1"
+  ],
+  "judge_gold_label": "contradicted",
+  "judge_retrieved_label": "supported"
+ },
+ {
+  "item_id": "H45",
+  "claim_key": "7664228|d5f4f9ba8d",
+  "question_id": "7664228",
+  "claim": "The effect of early discharge on quality of care depends on the discharge planning and community support available in Winnipeg hospitals.",
+  "conditions": [
+   "C0",
+   "C2"
+  ],
+  "judge_gold_label": "not_addressed",
+  "judge_retrieved_label": "not_addressed"
+ },
+ {
+  "item_id": "H46",
+  "claim_key": "8245806|dd1cba8aa1",
+  "question_id": "8245806",
+  "claim": "Residency sites may not fully represent community practice despite some overlap.",
+  "conditions": [
+   "C0",
+   "C2"
+  ],
+  "judge_gold_label": "supported",
+  "judge_retrieved_label": "supported"
+ },
+ {
+  "item_id": "H47",
+  "claim_key": "24964725|e1dcf318e2",
+  "question_id": "24964725",
+  "claim": "The other abstracts focus on stroke recovery and tuberculosis treatment decisions.",
+  "conditions": [
+   "C1"
+  ],
+  "judge_gold_label": "not_addressed",
+  "judge_retrieved_label": "not_addressed"
+ },
+ {
+  "item_id": "H48",
+  "claim_key": "22513023|4d3126bced",
+  "question_id": "22513023",
+  "claim": "Premature aging involves biological, social, and environmental factors.",
+  "conditions": [
+   "C0",
+   "C2"
+  ],
+  "judge_gold_label": "not_addressed",
+  "judge_retrieved_label": "not_addressed"
+ },
+ {
+  "item_id": "H49",
+  "claim_key": "14631523|2d5f188379",
+  "question_id": "14631523",
+  "claim": "Sub-classification guides treatment decisions and is clinically meaningful.",
+  "conditions": [
+   "C0"
+  ],
+  "judge_gold_label": "contradicted",
+  "judge_retrieved_label": "contradicted"
+ },
+ {
+  "item_id": "H50",
+  "claim_key": "24866606|76ef54f044",
+  "question_id": "24866606",
+  "claim": "The presence of fellows increases the availability of expert guidance and hands-on training opportunities.",
+  "conditions": [
+   "C0",
+   "C2"
+  ],
+  "judge_gold_label": "supported",
+  "judge_retrieved_label": "supported"
+ },
+ {
+  "item_id": "H51",
+  "claim_key": "17691856|eb319d8d97",
+  "question_id": "17691856",
+  "claim": "Rural midwives may develop broader skills due to handling a wider range of situations independently.",
+  "conditions": [
+   "C0",
+   "C2"
+  ],
+  "judge_gold_label": "supported",
+  "judge_retrieved_label": "supported"
+ },
+ {
+  "item_id": "H52",
+  "claim_key": "12172698|03b3953f2e",
+  "question_id": "12172698",
+  "claim": "Beta-endorphins are endogenous opioid peptides involved in modulating pain and reward pathways.",
+  "conditions": [
+   "C0",
+   "C2"
+  ],
+  "judge_gold_label": "supported",
+  "judge_retrieved_label": "supported"
+ },
+ {
+  "item_id": "H53",
+  "claim_key": "18537964|421b2ba4cd",
+  "question_id": "18537964",
+  "claim": "PMID 18537964 studied the impact of physician specialty on the frequency and depth of medication history documentation.",
+  "conditions": [
+   "C1"
+  ],
+  "judge_gold_label": "supported",
+  "judge_retrieved_label": "supported"
+ },
+ {
+  "item_id": "H54",
+  "claim_key": "22302761|347456ce3c",
+  "question_id": "22302761",
+  "claim": "Disruption of the stratum corneum barrier enhances skin permeability.",
+  "conditions": [
+   "C0",
+   "C2"
+  ],
+  "judge_gold_label": "supported",
+  "judge_retrieved_label": "supported"
+ },
+ {
+  "item_id": "H55",
+  "claim_key": "15800018|18b3640138",
+  "question_id": "15800018",
+  "claim": "Impaired fasting blood glucose (IFG) is associated with increased cardiovascular risk.",
+  "conditions": [
+   "C0",
+   "C2"
+  ],
+  "judge_gold_label": "supported",
+  "judge_retrieved_label": "supported"
+ },
+ {
+  "item_id": "H56",
+  "claim_key": "17076091|cb70843b0e",
+  "question_id": "17076091",
+  "claim": "Individuals with OSA often have decreased aerobic fitness, as measured by reduced VO2 max and exercise tolerance, likely due to impaired oxygen delivery and cardiovascular strain.",
+  "conditions": [
+   "C0",
+   "C2"
+  ],
+  "judge_gold_label": "not_addressed",
+  "judge_retrieved_label": "supported"
+ },
+ {
+  "item_id": "H57",
+  "claim_key": "22521460|4915ccc000",
+  "question_id": "22521460",
+  "claim": "The choice of delivery route should be individualized based on maternal and fetal status.",
+  "conditions": [
+   "C0",
+   "C2"
+  ],
+  "judge_gold_label": "not_addressed",
+  "judge_retrieved_label": "not_addressed"
+ },
+ {
+  "item_id": "H58",
+  "claim_key": "18948835|b8ea09e150",
+  "question_id": "18948835",
+  "claim": "Studies in rats have shown that NMU stimulates somatostatin release.",
+  "conditions": [
+   "C0",
+   "C2"
+  ],
+  "judge_gold_label": "supported",
+  "judge_retrieved_label": "supported"
+ },
+ {
+  "item_id": "H59",
+  "claim_key": "17601244|5b8a2adfce",
+  "question_id": "17601244",
+  "claim": "There are well-established associations among health status, disease activity, and damage in SLE patients.",
+  "conditions": [
+   "C0",
+   "C2"
+  ],
+  "judge_gold_label": "supported",
+  "judge_retrieved_label": "supported"
+ },
+ {
+  "item_id": "H60",
+  "claim_key": "24614851|2ced258cd2",
+  "question_id": "24614851",
+  "claim": "PMID 19468282 discusses traumatic spinal cord injury and does not provide relevant evidence for CSA prognosis.",
+  "conditions": [
+   "C1"
+  ],
+  "judge_gold_label": "not_addressed",
+  "judge_retrieved_label": "contradicted"
+ }
+]

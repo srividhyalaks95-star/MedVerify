@@ -1,0 +1,13 @@
+{
+ "frozen_on": "2026-12-02",
+ "note": "Prompts and pipeline frozen after two dev iterations (round1: original verifier prompt; round2: strict-excerpt verifier prompt). No further tuning. Held-out is run once.",
+ "sha256": {
+  "medverify_e2e/prompts_v2.py": "074e647f5274f9a99b7df8812f95de3eafbe352b2252b81ac7325fa4109fbd23",
+  "medverify_e2e/pipeline_v2.py": "c1eed4505dc05802f0baae48b977422cb8be00e8ef470cc0ddb06361c264f964",
+  "medverify_e2e/pipeline.py": "7967dc445ac134023d59a63679ebac4547079db27878fb7e75d33322f6ae263c",
+  "medverify/llm.py": "fb14c038240ed0086c6516cf7d3050d86c3aec2f2e593631e38960ad06173279"
+ },
+ "dev_outputs": ["run_dev_live_k3_round1.jsonl", "run_dev_live_k3.jsonl (round 2)"],
+ "heldout_command": ".venv/bin/python -m medverify_e2e.pipeline_v2 --set heldout --mode live --confirm_frozen",
+ "heldout_outputs": ["results/e2e/v2/run_heldout_live_k3.jsonl", "results/e2e/v2/config_heldout_live.json"]
+}

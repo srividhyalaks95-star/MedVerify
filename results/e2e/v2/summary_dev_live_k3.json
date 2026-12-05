@@ -1,0 +1,218 @@
+{
+ "run": "run_dev_live_k3.jsonl",
+ "n": 100,
+ "metrics": {
+  "C0": {
+   "accuracy": 0.43,
+   "macro_f1": 0.3341920577260484
+  },
+  "C1": {
+   "accuracy": 0.71,
+   "macro_f1": 0.5801081603673827
+  },
+  "C2": {
+   "accuracy": 0.53,
+   "macro_f1": 0.4384478266831208
+  }
+ },
+ "per_class_f1": {
+  "C0": {
+   "yes": 0.6071428571428571,
+   "no": 0.2978723404255319,
+   "maybe": 0.0975609756097561
+  },
+  "C1": {
+   "yes": 0.8235294117647058,
+   "no": 0.6440677966101694,
+   "maybe": 0.2727272727272727
+  },
+  "C2": {
+   "yes": 0.6909090909090909,
+   "no": 0.47058823529411764,
+   "maybe": 0.15384615384615385
+  }
+ },
+ "predicted_distribution": {
+  "C0": {
+   "yes": 54,
+   "maybe": 34,
+   "no": 12
+  },
+  "C1": {
+   "yes": 61,
+   "no": 24,
+   "maybe": 15
+  },
+  "C2": {
+   "yes": 52,
+   "maybe": 32,
+   "no": 16
+  }
+ },
+ "confusion": {
+  "C0": {
+   "labels": [
+    "yes",
+    "no",
+    "maybe"
+   ],
+   "rows_gold_cols_pred": [
+    [
+     34,
+     5,
+     19
+    ],
+    [
+     15,
+     7,
+     13
+    ],
+    [
+     5,
+     0,
+     2
+    ]
+   ]
+  },
+  "C1": {
+   "labels": [
+    "yes",
+    "no",
+    "maybe"
+   ],
+   "rows_gold_cols_pred": [
+    [
+     49,
+     5,
+     4
+    ],
+    [
+     8,
+     19,
+     8
+    ],
+    [
+     4,
+     0,
+     3
+    ]
+   ]
+  },
+  "C2": {
+   "labels": [
+    "yes",
+    "no",
+    "maybe"
+   ],
+   "rows_gold_cols_pred": [
+    [
+     38,
+     4,
+     16
+    ],
+    [
+     10,
+     12,
+     13
+    ],
+    [
+     4,
+     0,
+     3
+    ]
+   ]
+  }
+ },
+ "c0_to_c2": {
+  "wrong_to_right": 13,
+  "right_to_wrong": 3,
+  "wrong_to_wrong": 12,
+  "unchanged": 72
+ },
+ "c0_to_c1": {
+  "wrong_to_right": 34,
+  "right_to_wrong": 6,
+  "wrong_to_wrong": 8,
+  "unchanged": 52
+ },
+ "c1_vs_c0": {
+  "diff": 0.24493573670523452,
+  "ci": [
+   0.1236923619249237,
+   0.3656190142032853
+  ]
+ },
+ "c2_vs_c0": {
+  "diff": 0.1045179598046926,
+  "ci": [
+   0.03727947674500856,
+   0.18017707482891793
+  ]
+ },
+ "c2_vs_c1": {
+  "diff": -0.1404177769005419,
+  "ci": [
+   -0.26740603549526404,
+   -0.017707409366088684
+  ]
+ },
+ "overhead_per_question": [
+  {
+   "condition": "C0",
+   "llm_calls": 1.0,
+   "input_tokens": 202.7,
+   "output_tokens": 99.85,
+   "cost_usd": 0.00024084
+  },
+  {
+   "condition": "C1",
+   "llm_calls": 1.0,
+   "input_tokens": 1094.85,
+   "output_tokens": 120.59,
+   "cost_usd": 0.0006308840000000001
+  },
+  {
+   "condition": "C2",
+   "llm_calls": 9.24,
+   "input_tokens": 9384.67,
+   "output_tokens": 1157.06,
+   "cost_usd": 0.005605164
+  }
+ ],
+ "gold_distribution": {
+  "yes": 58,
+  "no": 35,
+  "maybe": 7
+ },
+ "bucket_counts": {
+  "Retrieval misses": 103,
+  "Misleading evidence": 36,
+  "Over-correction": 3
+ },
+ "runtime_verifier_stats": {
+  "claims": 599,
+  "raw_verifier_verdicts": {
+   "not_addressed": 218,
+   "supported": 347,
+   "contradicted": 34
+  },
+  "effective_verdicts": {
+   "not_addressed": 240,
+   "supported": 332,
+   "contradicted": 27
+  },
+  "evidence_records_checked": 381,
+  "evidence_invalid": 22,
+  "verifier_failures": 0,
+  "final_statuses": {
+   "unverified": 240,
+   "supported": 332,
+   "corrected": 25,
+   "removed": 2
+  },
+  "enforcement_overrides": {
+   "supported_claim_status_changed": 1,
+   "correction_rejected": 1
+  }
+ }
+}

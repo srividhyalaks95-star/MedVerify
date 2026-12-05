@@ -1,14 +1,6 @@
 pandas
 numpy
 scikit-learn
-torch
-transformers
-datasets
-accelerate
-sentence-transformers
-faiss-cpu
 rank-bm25
 openai
 streamlit
-matplotlib
-tqdm

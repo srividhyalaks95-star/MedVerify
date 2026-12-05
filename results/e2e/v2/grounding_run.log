@@ -1,0 +1,86 @@
+C1 claims 547; unique claims 1156; judge calls 2312 (+100 extraction)
+{
+ "gold_abstract_in_top3": {
+  "count": 98,
+  "of": 100
+ },
+ "judge_failures": 0,
+ "usage": {
+  "calls_total": 2412,
+  "calls_real": 2412,
+  "calls_cached": 0,
+  "in_tokens": 2197625,
+  "out_tokens": 113570,
+  "latency_s": 3429.77,
+  "cost_usd": 1.060762,
+  "mode": "live",
+  "model": "gpt-4.1-mini",
+  "price_per_1M_in_out": [
+   0.4,
+   1.6
+  ]
+ },
+ "usage_by_stage": {
+  "c1_extract": {
+   "calls": 100,
+   "cached": 0,
+   "in_tok": 18478,
+   "out_tok": 12527,
+   "cost_usd": 0.027434
+  },
+  "ground_gold": {
+   "calls": 1156,
+   "cached": 0,
+   "in_tok": 718627,
+   "out_tok": 49402,
+   "cost_usd": 0.366494
+  },
+  "ground_retrieved": {
+   "calls": 1156,
+   "cached": 0,
+   "in_tok": 1460520,
+   "out_tok": 51641,
+   "cost_usd": 0.666834
+  }
+ },
+ "annotation_sample": {
+  "n_unique": 60,
+  "target": 60,
+  "seed": 0,
+  "per_condition_label_counts": {
+   "C0": {
+    "contradicted": 10,
+    "supported": 20,
+    "not_addressed": 10
+   },
+   "C1": {
+    "supported": 10,
+    "contradicted": 5,
+    "not_addressed": 5
+   },
+   "C2": {
+    "supported": 20,
+    "contradicted": 5,
+    "not_addressed": 10
+   }
+  },
+  "available_unique_by_condition_label": {
+   "C0": {
+    "supported": 334,
+    "contradicted": 26,
+    "not_addressed": 232
+   },
+   "C1": {
+    "supported": 439,
+    "contradicted": 56,
+    "not_addressed": 52
+   },
+   "C2": {
+    "supported": 351,
+    "contradicted": 10,
+    "not_addressed": 229
+   }
+  }
+ }
+}
+exit=0
